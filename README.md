@@ -1,7 +1,10 @@
-# ISOX-PS2-Downloads
-ISOX PS2 para Android ARM64 • Downloads oficiais do emulador. O APK está disponível em Releases.
+# ISOX PS2 para Android ARM64
 
-[Baixar o APK estável do ISOX PS2](https://github.com/DennyXimenes/ISOX-PS2-Downloads/releases/latest)
+**[Baixar APK oficial · 2.0.0 Alpha 4.1 · Build 205](https://github.com/DennyXimenes/ISOX-PS2-Downloads/releases/download/v2.0.0-alpha4.1/ISOX-PS2-v2.0.0-alpha4.1-build205.apk)**
+
+Download direto de 58,9 MB. Esta edição é experimental e instala separadamente da versão 1.0.0.
+
+[Site oficial](https://isoxps2.netlify.app/) · [Detalhes e SHA-256](https://github.com/DennyXimenes/ISOX-PS2-Downloads/releases/tag/v2.0.0-alpha4.1)
 
 ## Precisa de ajuda com a BIOS?
 
